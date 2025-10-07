@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Remove MIUI Log</string>
+    <string name="xposed_description">Remove MIUI Log</string>
+</resources>
